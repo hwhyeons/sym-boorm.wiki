@@ -2,7 +2,7 @@
 
 
 <div align="center">
-<img width="100%" height="100%" alt="symboorm-hero-image" src="https://github.com/user-attachments/assets/9a096087-cd3b-4731-8fcb-eebf79941bbf" />
+<img width="100%" height="100%" alt="symboorm-hero-image" src="https://github.com/user-attachments/assets/d3506cbc-a63f-446a-ab1f-0cbde3f86053" />
 
 
 # 쉼, 부름 
@@ -32,10 +32,10 @@
 
 ### 협업 · 문서
 
-[![Wiki](https://img.shields.io/badge/Wiki-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki)
+[![Wiki](https://img.shields.io/badge/Wiki-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hwhyeons/sym-boorm/wiki)
 [![Discussions](https://img.shields.io/badge/Discussions-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/discussions)
 [![Ground Rule](https://img.shields.io/badge/Ground%20Rule-그라운드%20룰-2088FF?style=for-the-badge&logo=readthedocs&logoColor=white)](docs/ground_rule.md)
-[![Git 컨벤션](https://img.shields.io/badge/Git%20컨벤션-깃%20컨벤션-2088FF?style=for-the-badge&logo=git&logoColor=white)](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/%EA%B9%83-%EC%BB%A8%EB%B2%A4%EC%85%98)
+[![Git 컨벤션](https://img.shields.io/badge/Git%20컨벤션-깃%20컨벤션-2088FF?style=for-the-badge&logo=git&logoColor=white)](https://github.com/hwhyeons/sym-boorm/wiki/%EA%B9%83-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 
 </div>
@@ -58,7 +58,7 @@
 
 | [서석희](https://github.com/seoki180) | [이동혁](https://github.com/hyeok2044) | [임현성](https://github.com/hwhyeons) | [정현서](https://github.com/dlsnfl0615) |
 | :---: | :---: | :---: | :---: |
-| <img width="120" alt="image" src="https://github.com/user-attachments/assets/ef2fd8a8-406e-45e8-9cb2-db383e1eba16" /> | <img width="120" alt="image" src="https://github.com/user-attachments/assets/cef592bb-68c0-498f-afaa-3e11da3fc574" /> | <img width="120" alt="image" src="https://github.com/user-attachments/assets/4c4286e7-597d-4dbf-812e-2aa0b92f137c" /> | <img width="120" alt="image" src="https://github.com/user-attachments/assets/563f588e-658b-46b2-9c90-158d1e9a4b80" /> |
+| <img width="120" alt="image" src="https://github.com/user-attachments/assets/72e12e3e-dcb0-40b9-a770-5b6efb885bea" /> | <img width="120" alt="image" src="https://github.com/user-attachments/assets/e13cf170-32b8-4b99-9ed8-1a573a98d067" /> | <img width="120" alt="image" src="https://github.com/user-attachments/assets/bc62f1bd-6983-4d70-aeb8-8dc0382f5bb4" /> | <img width="120" alt="image" src="https://github.com/user-attachments/assets/b5b41333-1380-4039-ba43-6d2a44bd47e6" /> |
 
 ---
 
@@ -69,8 +69,8 @@
 
 |                    캐릭터                     |   역할    |     코드명      | 하는 일                            |
 |:------------------------------------------:|:-------:|:------------:|---------------------------------|
-| <img width="90" alt="image" src="https://github.com/user-attachments/assets/0f034b41-47ac-494e-8d9e-7225615f4429" /> | 🙋 요청자  | **부르미** (P1) | 근거리 서류·샘플·비품 전달이 필요한 사무직 실무자    |
-| <img width="90" alt="image" src="https://github.com/user-attachments/assets/83d52e1e-8b98-4f08-9f1f-6fbb077a2bf4" /> | 🛵 수행자  | **드리미** (P2) | 동선 중 유휴 시간에 배송을 수행하고 보수를 받는 직장인 |
+| <img width="90" alt="image" src="https://github.com/user-attachments/assets/968cd638-e744-4a20-89e0-0b8facdebd45" /> | 🙋 요청자  | **부르미** (P1) | 근거리 서류·샘플·비품 전달이 필요한 사무직 실무자    |
+| <img width="90" alt="image" src="https://github.com/user-attachments/assets/1f4aab71-3e57-4cc8-b439-05a261a34fd8" /> | 🛵 수행자  | **드리미** (P2) | 동선 중 유휴 시간에 배송을 수행하고 보수를 받는 직장인 |
 |                     —                      | 🛠️ 운영자 |    Admin     | 인증 심사, 신고 처리, 요청 모니터링           |
 
 ---
@@ -86,11 +86,11 @@
 
 ## 서비스 아키텍쳐
 
-<img width="100%" height="100%" alt="image" src="https://github.com/user-attachments/assets/1c066699-0073-4cd7-8d71-dfd2b49a5c9a" />
+<img width="100%" height="100%" alt="image" src="https://github.com/user-attachments/assets/1be9bc64-0d4f-42e2-a511-64b614b1f512" />
 
 
 ### ERD
-<img width="100%" height="100%" alt="image" src="https://github.com/user-attachments/assets/d53e9b18-66ec-49f7-9a71-cff1821025e5" />
+<img width="100%" height="100%" alt="image" src="https://github.com/user-attachments/assets/2e94e0ae-62c6-4b7d-9702-b440dc3e6704" />
 
 
 
@@ -146,33 +146,33 @@
 
 ## 🧠 기술 결정
 
-- [세션 vs 토큰](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/%EC%84%B8%EC%85%98%28Sessions%29-VS-%ED%86%A0%ED%81%B0%28Token%29)
-- [매칭 시스템 설계](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/%EB%A7%A4%EC%B9%AD_%EC%8B%9C%EC%8A%A4%ED%85%9C_%EC%84%A4%EA%B3%84)
-- [세션 및 다중 탭 처리 정책](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/%EC%84%B8%EC%85%98-%EB%B0%8F-%EB%8B%A4%EC%A4%91-%ED%83%AD-%EC%B2%98%EB%A6%AC-%EC%A0%95%EC%B1%85)
-- [드리미 GPS 끊김 감지 정책](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/%EB%93%9C%EB%A6%AC%EB%AF%B8-GPS-%EB%81%8A%EA%B9%80-%EA%B0%90%EC%A7%80-%EC%A0%95%EC%B1%85)
-- [Redis 기반 로그인 대기열 도입기](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/Redis-%EA%B8%B0%EB%B0%98-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EB%8C%80%EA%B8%B0%EC%97%B4-%EB%8F%84%EC%9E%85%EA%B8%B0)
-- [활동 내역 조회를 커서 기반 페이지네이션으로 진행](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/%ED%99%9C%EB%8F%99-%EB%82%B4%EC%97%AD-%EC%A1%B0%ED%9A%8C%EB%A5%BC-%EC%BB%A4%EC%84%9C-%EA%B8%B0%EB%B0%98-%ED%8E%98%EC%9D%B4%EC%A7%80%EB%84%A4%EC%9D%B4%EC%85%98%EC%9C%BC%EB%A1%9C-%EC%A7%84%ED%96%89)
+- [세션 vs 토큰](https://github.com/hwhyeons/sym-boorm/wiki/%EC%84%B8%EC%85%98%28Sessions%29-VS-%ED%86%A0%ED%81%B0%28Token%29)
+- [매칭 시스템 설계](https://github.com/hwhyeons/sym-boorm/wiki/%EB%A7%A4%EC%B9%AD_%EC%8B%9C%EC%8A%A4%ED%85%9C_%EC%84%A4%EA%B3%84)
+- [세션 및 다중 탭 처리 정책](https://github.com/hwhyeons/sym-boorm/wiki/%EC%84%B8%EC%85%98-%EB%B0%8F-%EB%8B%A4%EC%A4%91-%ED%83%AD-%EC%B2%98%EB%A6%AC-%EC%A0%95%EC%B1%85)
+- [드리미 GPS 끊김 감지 정책](https://github.com/hwhyeons/sym-boorm/wiki/%EB%93%9C%EB%A6%AC%EB%AF%B8-GPS-%EB%81%8A%EA%B9%80-%EA%B0%90%EC%A7%80-%EC%A0%95%EC%B1%85)
+- [Redis 기반 로그인 대기열 도입기](https://github.com/hwhyeons/sym-boorm/wiki/Redis-%EA%B8%B0%EB%B0%98-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EB%8C%80%EA%B8%B0%EC%97%B4-%EB%8F%84%EC%9E%85%EA%B8%B0)
+- [활동 내역 조회를 커서 기반 페이지네이션으로 진행](https://github.com/hwhyeons/sym-boorm/wiki/%ED%99%9C%EB%8F%99-%EB%82%B4%EC%97%AD-%EC%A1%B0%ED%9A%8C%EB%A5%BC-%EC%BB%A4%EC%84%9C-%EA%B8%B0%EB%B0%98-%ED%8E%98%EC%9D%B4%EC%A7%80%EB%84%A4%EC%9D%B4%EC%85%98%EC%9C%BC%EB%A1%9C-%EC%A7%84%ED%96%89)
 
 ## 🔧 트러블슈팅
 
-- [UploadSession - 옛 키 재사용 공격 방어 설계](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/UploadSession-%E2%80%90-%EC%98%9B-%ED%82%A4-%EC%9E%AC%EC%82%AC%EC%9A%A9-%EA%B3%B5%EA%B2%A9-%EB%B0%A9%EC%96%B4-%EC%84%A4%EA%B3%84)
-- [8/6 · EC2 SSH 접속 불가](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/8_6_%EB%B0%B0%ED%8F%AC%EC%A4%91_%EC%9E%A5%EC%95%A0)
-- [8/7 · 매칭 확정 후 Delivery가 생성되지 않는 고아 Order 문제](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/%EB%A7%A4%EC%B9%AD-%ED%99%95%EC%A0%95-%ED%9B%84-Delivery%EA%B0%80-%EC%83%9D%EC%84%B1%EB%90%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B3%A0%EC%95%84-Order-%EB%AC%B8%EC%A0%9C)
-- [8/8 · 영속성 컨텍스트 detach로 dirty checking 미반영 문제 (@Modifying(clearAutomatically = true))](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/%EC%98%81%EC%86%8D%EC%84%B1-%EC%BB%A8%ED%85%8D%EC%8A%A4%ED%8A%B8-detach%EB%A1%9C-dirty-checking-%EB%AF%B8%EB%B0%98%EC%98%81-%EB%AC%B8%EC%A0%9C-%28%40Modifying%28clearAutomatically-%3D-true%29%29)
+- [UploadSession - 옛 키 재사용 공격 방어 설계](https://github.com/hwhyeons/sym-boorm/wiki/UploadSession-%E2%80%90-%EC%98%9B-%ED%82%A4-%EC%9E%AC%EC%82%AC%EC%9A%A9-%EA%B3%B5%EA%B2%A9-%EB%B0%A9%EC%96%B4-%EC%84%A4%EA%B3%84)
+- [8/6 · EC2 SSH 접속 불가](https://github.com/hwhyeons/sym-boorm/wiki/8_6_%EB%B0%B0%ED%8F%AC%EC%A4%91_%EC%9E%A5%EC%95%A0)
+- [8/7 · 매칭 확정 후 Delivery가 생성되지 않는 고아 Order 문제](https://github.com/hwhyeons/sym-boorm/wiki/%EB%A7%A4%EC%B9%AD-%ED%99%95%EC%A0%95-%ED%9B%84-Delivery%EA%B0%80-%EC%83%9D%EC%84%B1%EB%90%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B3%A0%EC%95%84-Order-%EB%AC%B8%EC%A0%9C)
+- [8/8 · 영속성 컨텍스트 detach로 dirty checking 미반영 문제 (@Modifying(clearAutomatically = true))](https://github.com/hwhyeons/sym-boorm/wiki/%EC%98%81%EC%86%8D%EC%84%B1-%EC%BB%A8%ED%85%8D%EC%8A%A4%ED%8A%B8-detach%EB%A1%9C-dirty-checking-%EB%AF%B8%EB%B0%98%EC%98%81-%EB%AC%B8%EC%A0%9C-%28%40Modifying%28clearAutomatically-%3D-true%29%29)
 - [매칭 확정 후 Delivery 생성 실패로 Orders가 `IN_PROGRESS`에 고착되는 문제](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/%EB%A7%A4%EC%B9%AD-%ED%99%95%EC%A0%95-%ED%9B%84-Delivery-%EC%83%9D%EC%84%B1-%EC%8B%A4%ED%8C%A8%EB%A1%9C-Orders%EA%B0%80-%60IN_PROGRESS%60%EC%97%90-%EA%B3%A0%EC%B0%A9%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)
-- [매칭이 성공하지 않았음에도 Orders 테이블에 PENDING으로 상태 변경하는 문제](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/%EB%A7%A4%EC%B9%AD%EC%9D%B4-%EC%84%B1%EA%B3%B5%ED%95%98%EC%A7%80-%EC%95%8A%EC%95%98%EC%9D%8C%EC%97%90%EB%8F%84-Orders-%ED%85%8C%EC%9D%B4%EB%B8%94%EC%97%90-PENDING%EC%9C%BC%EB%A1%9C-%EC%83%81%ED%83%9C-%EB%B3%80%EA%B2%BD%ED%95%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)
-- [부르미 확인 타임아웃 시 주문 DB·매칭 메모리 불일치](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/%EB%B6%80%EB%A5%B4%EB%AF%B8-%ED%99%95%EC%9D%B8-%ED%83%80%EC%9E%84%EC%95%84%EC%9B%83-%EC%8B%9C-%EC%A3%BC%EB%AC%B8-DB%C2%B7%EB%A7%A4%EC%B9%AD-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%B6%88%EC%9D%BC%EC%B9%98)
-- [주변 콜 조회 수동 N+1 개선](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/%EC%A3%BC%EB%B3%80-%EC%BD%9C-%EC%A1%B0%ED%9A%8C-%EC%88%98%EB%8F%99-N-1-%EA%B0%9C%EC%84%A0)
-- [카카오 API 응답 Redis 캐시 설계](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/%EC%B9%B4%EC%B9%B4%EC%98%A4-API-%EC%9D%91%EB%8B%B5-Redis-%EC%BA%90%EC%8B%9C-%EC%84%A4%EA%B3%84)
-- [드리미 오프라인 조회에 필요한 복합 인덱스 추가](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/%EB%93%9C%EB%A6%AC%EB%AF%B8-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%EC%A1%B0%ED%9A%8C%EC%97%90-%ED%95%84%EC%9A%94%ED%95%9C-%EB%B3%B5%ED%95%A9-%EC%9D%B8%EB%8D%B1%EC%8A%A4-%EC%B6%94%EA%B0%80)
-- [매칭 단계 취소시 포인트 이중 환불 문제](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/%EB%A7%A4%EC%B9%AD-%EB%8B%A8%EA%B3%84-%EC%B7%A8%EC%86%8C%EC%8B%9C-%ED%8F%AC%EC%9D%B8%ED%8A%B8-%EC%9D%B4%EC%A4%91-%ED%99%98%EB%B6%88-%EB%AC%B8%EC%A0%9C)
+- [매칭이 성공하지 않았음에도 Orders 테이블에 PENDING으로 상태 변경하는 문제](https://github.com/hwhyeons/sym-boorm/wiki/%EB%A7%A4%EC%B9%AD%EC%9D%B4-%EC%84%B1%EA%B3%B5%ED%95%98%EC%A7%80-%EC%95%8A%EC%95%98%EC%9D%8C%EC%97%90%EB%8F%84-Orders-%ED%85%8C%EC%9D%B4%EB%B8%94%EC%97%90-PENDING%EC%9C%BC%EB%A1%9C-%EC%83%81%ED%83%9C-%EB%B3%80%EA%B2%BD%ED%95%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)
+- [부르미 확인 타임아웃 시 주문 DB·매칭 메모리 불일치](https://github.com/hwhyeons/sym-boorm/wiki/%EB%B6%80%EB%A5%B4%EB%AF%B8-%ED%99%95%EC%9D%B8-%ED%83%80%EC%9E%84%EC%95%84%EC%9B%83-%EC%8B%9C-%EC%A3%BC%EB%AC%B8-DB%C2%B7%EB%A7%A4%EC%B9%AD-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%B6%88%EC%9D%BC%EC%B9%98)
+- [주변 콜 조회 수동 N+1 개선](https://github.com/hwhyeons/sym-boorm/wiki/%EC%A3%BC%EB%B3%80-%EC%BD%9C-%EC%A1%B0%ED%9A%8C-%EC%8B%9C-%EB%B0%98%EB%B3%B5%EB%90%98%EB%8D%98-%EC%A3%BC%EB%AC%B8-%EC%A1%B0%ED%9A%8C-%EA%B0%9C%EC%84%A0)
+- [카카오 API 응답 Redis 캐시 설계](https://github.com/hwhyeons/sym-boorm/wiki/%EC%B9%B4%EC%B9%B4%EC%98%A4-API-%EC%9D%91%EB%8B%B5-Redis-%EC%BA%90%EC%8B%9C-%EC%84%A4%EA%B3%84)
+- [드리미 오프라인 조회에 필요한 복합 인덱스 추가](https://github.com/hwhyeons/sym-boorm/wiki/%EB%93%9C%EB%A6%AC%EB%AF%B8-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%EC%A1%B0%ED%9A%8C%EC%97%90-%ED%95%84%EC%9A%94%ED%95%9C-%EB%B3%B5%ED%95%A9-%EC%9D%B8%EB%8D%B1%EC%8A%A4-%EC%B6%94%EA%B0%80)
+- [매칭 단계 취소시 포인트 이중 환불 문제](https://github.com/hwhyeons/sym-boorm/wiki/%EB%A7%A4%EC%B9%AD-%EB%8B%A8%EA%B3%84-%EC%B7%A8%EC%86%8C%EC%8B%9C-%ED%8F%AC%EC%9D%B8%ED%8A%B8-%EC%9D%B4%EC%A4%91-%ED%99%98%EB%B6%88-%EB%AC%B8%EC%A0%9C)
 
 ## 🧪 부하테스트
 
-- [매칭 부하테스트](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/%EB%A7%A4%EC%B9%AD-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8)
-- [매칭 부하테스트 보고서 (8.12)](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/%EB%A7%A4%EC%B9%AD-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%B3%B4%EA%B3%A0%EC%84%9C-8.12)
-- [매칭 부하테스트 보고서 (8.13)](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/%EB%A7%A4%EC%B9%AD-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%B3%B4%EA%B3%A0%EC%84%9C-8.13)
-- [매칭 부하테스트 보고서 (8.13 · 외부 API 트랜잭션)](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/%EB%A7%A4%EC%B9%AD-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%B3%B4%EA%B3%A0%EC%84%9C-8.13-%EC%99%B8%EB%B6%80-API-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98)
+- [매칭 부하테스트](https://github.com/hwhyeons/sym-boorm/wiki/%EB%A7%A4%EC%B9%AD-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8)
+- [매칭 부하테스트 보고서 (8.12)](https://github.com/hwhyeons/sym-boorm/wiki/%EB%A7%A4%EC%B9%AD-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%B3%B4%EA%B3%A0%EC%84%9C-8.12)
+- [매칭 부하테스트 보고서 (8.13)](https://github.com/hwhyeons/sym-boorm/wiki/%EB%A7%A4%EC%B9%AD-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%B3%B4%EA%B3%A0%EC%84%9C-8.13)
+- [매칭 부하테스트 보고서 (8.13 · 외부 API 트랜잭션)](https://github.com/hwhyeons/sym-boorm/wiki/%EB%A7%A4%EC%B9%AD-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%B3%B4%EA%B3%A0%EC%84%9C-8.13-%EC%99%B8%EB%B6%80-API-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98)
 - [매칭 부하테스트 보고서 (8.16 · 동시 접속 용량)](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/%EB%A7%A4%EC%B9%AD-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%B3%B4%EA%B3%A0%EC%84%9C-8.16-%EB%8F%99%EC%8B%9C-%EC%A0%91%EC%86%8D-%EC%9A%A9%EB%9F%89)
 
 <sub>Softeer Bootcamp 8th · WEB Team 3 · 이 위키는 팀 노션에서 동기화됩니다 📄</sub>

@@ -36,7 +36,7 @@ $O(N^3)$이라는 이유만으로 실시간 처리가 불가능하다고 단정�
 
 현재의 배정 문제는 Min-Cost Max-Flow, 즉 최소 비용 최대 유량 문제로 비교적 자연스럽게 표현할 수 있다.
 
-<img width="929" height="318" alt="image" src="https://github.com/user-attachments/assets/66701a75-9d1f-4af4-82a6-f8c6ee1b7fb5" />
+<img width="929" height="318" alt="image" src="https://github.com/user-attachments/assets/a8ff9c71-bdce-495c-9482-78e96356a275" />
 
 네트워크는 다음과 같이 구성할 수 있다.
 
@@ -60,7 +60,7 @@ Greedy 방식은 현재 선택할 수 있는 후보 중 점수가 가장 좋은 
 
 구현이 단순하고 계산량을 예측하기 쉽지만, 먼저 선택한 하나의 간선 때문에 이후에 매우 나쁜 선택만 남을 수 있다.
 
-<img width="927" height="291" alt="image" src="https://github.com/user-attachments/assets/e1076b1d-1adb-4caf-9fee-3c5170d6c523" />
+<img width="927" height="291" alt="image" src="https://github.com/user-attachments/assets/746c5aba-0f37-43a6-b246-1812dc2af14c" />
 
 예를 들어 두 주문과 네 명의 드리미 사이에 다음과 같은 후보가 있다고 하자. 점수가 낮을수록 좋은 후보다. 각 주문은 최대 두 명의 드리미에게 제안할 수 있고, 각 드리미는 하나의 주문만 제안받을 수 있다.
 

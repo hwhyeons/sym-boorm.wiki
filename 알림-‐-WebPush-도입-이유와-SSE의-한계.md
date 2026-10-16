@@ -74,7 +74,7 @@ npx web-push generate-vapid-keys   # 저장소 밖에서 한 번만 생성
 
 ### 사용자가 만약 외부 브라우저로 접속한다면?
 
-<img width="1080" height="2340" alt="image" src="https://github.com/user-attachments/assets/badb5d75-4238-467a-8de2-2b612115c68d" />
+<img width="1080" height="2340" alt="image" src="https://github.com/user-attachments/assets/831c9532-c6a3-40e5-b90e-5bcfadb7a717" />
 
 
 언급했듯이, 핵심 상태 변화 알림은 SSE로 수행됨.

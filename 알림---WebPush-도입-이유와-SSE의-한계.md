@@ -11,7 +11,7 @@
 
 등의 화면을 상태를 바로 변경하는 데 사용합니다.
 
-<img width="395" height="596" alt="image" src="https://github.com/user-attachments/assets/24f24fb0-8db8-466a-b945-8770dfac7bda" />
+<img width="395" height="596" alt="image" src="https://github.com/user-attachments/assets/c384c6fa-3a7f-4280-955e-6add7f2b0478" />
 
 (이렇게 매칭 팝업 등이 뜰 때 SSE를 통해 빠르게 알림을 전달 받습니다.)
 

@@ -4,7 +4,7 @@
 
 이를 통해 주문자(부르미)는 배달원(드리미)의 현재 위치를 확인할 수 있습니다.
 
-<img width="644" height="770" alt="image" src="https://github.com/user-attachments/assets/40e8e704-875d-43e8-a848-c01fdcc5b1a1" />
+<img width="644" height="770" alt="image" src="https://github.com/user-attachments/assets/8043620f-004d-4b25-842f-b20ed1360b70" />
 
 <br>
 
@@ -64,7 +64,7 @@
 
 게다가 주문자 화면은 자기 연결이 끊긴 동안에는 배달원 관련 배너를 아예 띄우지 않고, 문구가 다른 별도 배너를 보여주도록 설정했습니다.
 
-<img width="540" height="907" alt="image" src="https://github.com/user-attachments/assets/1c88bb88-7b0a-4334-9694-67c133b0f63a" />
+<img width="540" height="907" alt="image" src="https://github.com/user-attachments/assets/5a478211-8859-4176-97aa-fed4dc510daf" />
 
 <sub>(이 사진은 주문자(부르미)가 바라보는 화면입니다)</sub>)
 

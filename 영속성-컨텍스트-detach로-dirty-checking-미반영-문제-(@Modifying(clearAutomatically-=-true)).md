@@ -115,7 +115,7 @@ status = 물품 배송중(DELIVERING)
 
 ### 2. 픽업 인증 사진을 확인하면서 업로드 세션을 소비합니다
 
-(업로드 세션에 대한 내용은 [링크](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/UploadSession-%E2%80%90-%EC%98%9B-%ED%82%A4-%EC%9E%AC%EC%82%AC%EC%9A%A9-%EA%B3%B5%EA%B2%A9-%EB%B0%A9%EC%96%B4-%EC%84%A4%EA%B3%84)를 참고해주세요)
+(업로드 세션에 대한 내용은 [링크](https://github.com/hwhyeons/sym-boorm/wiki/UploadSession-%E2%80%90-%EC%98%9B-%ED%82%A4-%EC%9E%AC%EC%82%AC%EC%9A%A9-%EA%B3%B5%EA%B2%A9-%EB%B0%A9%EC%96%B4-%EC%84%A4%EA%B3%84)를 참고해주세요)
 
 배달원(드리미)이 픽업을 완료하려면 먼저 픽업 인증 사진이 정상적으로 업로드됐는지 확인해야 합니다.
 

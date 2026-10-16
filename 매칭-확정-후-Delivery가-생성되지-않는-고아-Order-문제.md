@@ -6,7 +6,7 @@
 
 사진으로 보면
 
-<img width="401" height="600" alt="image" src="https://github.com/user-attachments/assets/47389a61-ec67-4887-b836-97011c62d6b3" />
+<img width="401" height="600" alt="image" src="https://github.com/user-attachments/assets/14ce592d-12ec-4091-84b2-a43d33fd049e" />
 
 이렇게 배달원(드리미)가 콜을 수락하고 주문자(부르미)가 상호 동의 하는 상황입니다.
 

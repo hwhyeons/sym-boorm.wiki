@@ -113,7 +113,7 @@ registerDreami()
 - 지연 작업: 드리미와 부르미의 응답시간 만료
 - 반복 작업: 주기적인 배치 매칭
 
-https://github.com/user-attachments/assets/ee11afe3-9411-4eec-9a37-6248cc488eb0
+https://github.com/user-attachments/assets/d573880b-f15c-43d5-b81f-f0c15fd12b22
 
 트리거가 HTTP 요청인지 타이머인지는 중요하지 않다. 모든 상태 변경이 같은 큐를 통과한다는 점이 중요하다.
 
@@ -252,9 +252,9 @@ MVP 기간에는 이 한계를 인식한 채 커밋 후 제출과 최신 상태 
 
 관련 측정 조건과 한계는 다음 문서에 남아 있다.
 
-- [매칭 부하테스트](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/%EB%A7%A4%EC%B9%AD-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8)
-- [매칭 부하테스트 보고서 8.13](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/%EB%A7%A4%EC%B9%AD-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%B3%B4%EA%B3%A0%EC%84%9C-8.13)
-- [매칭 부하테스트 보고서 8.13 · 외부 API 트랜잭션](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/%EB%A7%A4%EC%B9%AD-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%B3%B4%EA%B3%A0%EC%84%9C-8.13-%EC%99%B8%EB%B6%80-API-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98)
+- [매칭 부하테스트](https://github.com/hwhyeons/sym-boorm/wiki/%EB%A7%A4%EC%B9%AD-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8)
+- [매칭 부하테스트 보고서 8.13](https://github.com/hwhyeons/sym-boorm/wiki/%EB%A7%A4%EC%B9%AD-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%B3%B4%EA%B3%A0%EC%84%9C-8.13)
+- [매칭 부하테스트 보고서 8.13 · 외부 API 트랜잭션](https://github.com/hwhyeons/sym-boorm/wiki/%EB%A7%A4%EC%B9%AD-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%B3%B4%EA%B3%A0%EC%84%9C-8.13-%EC%99%B8%EB%B6%80-API-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98)
 - [매칭 부하테스트 보고서 8.16 · 동시 접속 용량](https://github.com/softeerbootcamp-8th/WEB-Team3-NaengSam/wiki/%EB%A7%A4%EC%B9%AD-%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%B3%B4%EA%B3%A0%EC%84%9C-8.16-%EB%8F%99%EC%8B%9C-%EC%A0%91%EC%86%8D-%EC%9A%A9%EB%9F%89)
 
 ## 락을 알게 된 지금도 같은 구조를 선택할까

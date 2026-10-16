@@ -11,7 +11,7 @@
 
 부름(주문)을 등록하는 과정을 사진으로 확인해보면
 
-<img width="417" height="711" alt="image" src="https://github.com/user-attachments/assets/0dbf6f81-2ae8-43ea-b7c2-08e2c246883e" />
+<img width="417" height="711" alt="image" src="https://github.com/user-attachments/assets/4f9b4335-2102-49cf-ba35-4128dfb32220" />
 
 저희 쉼,부름 서비스에서는 출발지와 도착지 사이의 예상 이동 시간, 물품 유형과 크기,무게 등을 설정하면
 이를 이용해서 요금을 결정합니다.
@@ -171,7 +171,7 @@ kakao:geo:서울특별시 강남구 테헤란로 427
 
 <figure>
 
-<img width="644" height="770" alt="image" src="https://github.com/user-attachments/assets/34d4f37c-a02b-4c80-b9ce-c4ad78e1ca5d" />
+<img width="644" height="770" alt="image" src="https://github.com/user-attachments/assets/eff6d688-dc48-4e4a-afd8-f3b01240ac44" />
 
 <sub>(도로 위에 있는 청록색 선이 추천 도보 경로)</sub>
 
